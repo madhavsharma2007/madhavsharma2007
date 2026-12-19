@@ -155,7 +155,7 @@ Data structures and algorithms problems and solutions, committed regularly to bu
 <!--STATS:START-->
 | Public repos | Followers | Stars earned | Top language |
 |:--:|:--:|:--:|:--:|
-| **9** | **18** | **12** | **TypeScript** |
+| **9** | **18** | **13** | **TypeScript** |
 <!--STATS:END-->
 
 ## 🔥 Live contribution counters (auto-updated)
@@ -163,7 +163,7 @@ Data structures and algorithms problems and solutions, committed regularly to bu
 <!--COUNTERS:START-->
 | Contributions (last year) | Current streak | Longest streak | Active days |
 |:--:|:--:|:--:|:--:|
-| **183** | **5 days**<br/><sub>14 Dec - 18 Dec</sub> | **7 days**<br/><sub>25 Sep - 01 Oct</sub> | **42** |
+| **187** | **6 days**<br/><sub>14 Dec - 19 Dec</sub> | **7 days**<br/><sub>25 Sep - 01 Oct</sub> | **43** |
 <!--COUNTERS:END-->
 
 <details>
@@ -173,10 +173,10 @@ Data structures and algorithms problems and solutions, committed regularly to bu
 <!--REPOS:START-->
 | Repository | About | Language | Last push |
 |:--|:--|:--|:--|
+| [JAVA_SCRIPT](https://github.com/madhavsharma2007/JAVA_SCRIPT) | practicing java and notes for revision | JavaScript | 2026-12-19 |
 | [DSA-PRACTICE](https://github.com/madhavsharma2007/DSA-PRACTICE) | A structured collection of Data Structures and Algorithms (DSA) problems, solutions, and practice programs implemented to strengthen problem-solving skills, improve logical thinking, and build strong programming fundamentals. | Python | 2026-12-18 |
 | [Portfolio](https://github.com/madhavsharma2007/Portfolio) | My Portfolio page. | TypeScript | 2026-12-16 |
 | [vidhya-sarthi](https://github.com/madhavsharma2007/vidhya-sarthi) | Vidhya Sarthi is a browser-based study notes app with local storage, folders, favorites, search, activity tracking, JSON backups, Gemini AI assistance, and optional Firebase Google sign-in. | JavaScript | 2026-12-16 |
-| [JAVA_SCRIPT](https://github.com/madhavsharma2007/JAVA_SCRIPT) | practicing java and notes for revision | JavaScript | 2026-12-15 |
 | [Flatforrent](https://github.com/madhavsharma2007/Flatforrent) | - | TypeScript | 2026-12-10 |
 | [-RescueRoute](https://github.com/madhavsharma2007/-RescueRoute) | Surplus food rescue platform for Delhi NCR. NGOs find time-sensitive food from donors, auto-match by distance and shelf life, assign volunteers, plan multi-pickup routes and track delivery impact. Built with React, TypeScript, Leaflet and Streamlit. | TypeScript | 2026-12-02 |
 <!--REPOS:END-->
@@ -201,7 +201,7 @@ Data structures and algorithms problems and solutions, committed regularly to bu
 <a href="https://portfolio-weld-kappa-56.vercel.app"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-f59e0b?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 
 <sub>Last auto-update: <!--UPDATED:START-->
-19 Dec 2026, 04:45 UTC
+19 Dec 2026, 11:46 UTC
 <!--UPDATED:END--></sub>
 
 </div>
