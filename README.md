@@ -27,18 +27,20 @@ Live checks against my deployments, run by the badge service every time this pag
 <!--COUNTERS:START-->
 | Contributions (last year) | Current streak | Longest streak | Active days |
 |:--:|:--:|:--:|:--:|
-| **—** | **—**<br/><sub>syncing…</sub> | **—**<br/><sub>syncing…</sub> | **—** |
+| **232** | **9 days**<br/><sub>14 Dec – 22 Dec</sub> | **9 days**<br/><sub>14 Dec – 22 Dec</sub> | **45** |
 
 | Pull requests | Commits | Issues | Reviews |
 |:--:|:--:|:--:|:--:|
-| **—**<br/><sub>all-time: 15</sub> | **—** | **—**<br/><sub>all-time: 1</sub> | **—** |
+| **15**<br/><sub>7% · all-time: 15</sub> | **206**<br/><sub>93%</sub> | **1**<br/><sub>0.5% · all-time: 1</sub> | **0**<br/><sub>0%</sub> |
 <!--COUNTERS:END-->
 
 <p align="center">
   <img src="./assets/activity-graph.svg" alt="GitHub activity breakdown and radar graph showing commits, pull requests, issues, and code reviews." width="100%" />
 </p>
 
-<p align="center"><sub>Auto-updated every 3 hours via GitHub Actions · Last synced: <!--UPDATED:START-->syncing…<!--UPDATED:END--></sub></p>
+<p align="center"><sub>Auto-updated every 3 hours via GitHub Actions · Last synced: <!--UPDATED:START-->
+22 Dec 2026, 13:59 UTC
+<!--UPDATED:END--></sub></p>
 
 ## Madhav API · v1
 
